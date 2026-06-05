@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/webview/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FFFDF7",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFFDF7"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": ""
+    }
+  },
+  "usingComponents": {}
+}

@@ -1,0 +1,9 @@
+{
+  "navigationStyle": "custom",
+  "disableScroll": true,
+  "backgroundColor": "#FFFDF7",
+  "usingComponents": {
+    "app-icon": "../../components/AppIcon",
+    "author-profile-view": "../../components/AuthorProfileView"
+  }
+}
